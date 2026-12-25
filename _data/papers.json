@@ -292,7 +292,7 @@
     pub: "IPDPS'18",
     authors: "Simone Atzeni, Ganesh Gopalakrishnan, Zvonimir Rakamaric, Ignacio Laguna, Gregory L Lee, Dong H Ahn",
     title: "SWORD: A Bounded Memory-Overhead Detector of OpenMP Data Races in Production Runs",
-    url: "https://ieeexplore.ieee.org/abstract/document/8425238)",
+    url: "https://ieeexplore.ieee.org/abstract/document/8425238",
     venue: "The The 32nd IEEE International Parallel and Distributed Processing Symposium (IPDPS), May, Vancouver, Canada, 2018"
 },
 {
